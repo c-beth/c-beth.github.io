@@ -92,6 +92,8 @@ I have assisted with the review process for 29 papers across several venues in t
 
 I have co-supervised 25+ theses at the Bachelor's and Master's level across topics spanning data mining and search & retrieval in networked, textual or spatial data. Note: As part of graduate training in our department, PhD candidates provide primary research and thesis supervision under the formal supervision of faculty members. Unless otherwise specified, these have been co-supervised with Prof. Dr. Matthias Renz at Kiel University.
 
+- *Efficient and Parallel Graphlet Counting on Heterogeneous Information Networks*, Master's thesis 2026
+  (Co-supervised with Mattis thor Straten, M.Sc. and Prof. Dr. Matthias Renz)
 - *Generating and Evaluating Random Heterogeneous Networks: Algorithmic Models and Parameter Optimization*, Master's thesis 2026
 - *Gender Bias in Translations: Comparing English to gender-neutral Languages such as Finnish and Turkish*, Bachelor's thesis 2026
   (Co-supervised with Dr. Pamela Fleischmann)
