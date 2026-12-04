@@ -9,7 +9,7 @@ exclude_from_nav: true
 
 **Angaben gemäß § 5 DDG:**
 
-Christian Beth<br>
+Dr.-Ing. Christian Beth<br>
 Institut für Informatik<br>
 Christian-Albrechts-Universität zu Kiel<br>
 Christian-Albrechts-Platz 4<br>
@@ -23,7 +23,7 @@ Telefon: +49 431 880-7278
 
 **Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV**
 
-Christian Beth (Anschrift wie oben)
+Dr.-Ing. Christian Beth (Anschrift wie oben)
 
 ---
 

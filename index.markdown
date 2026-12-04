@@ -11,7 +11,7 @@ layout: home
 			<img src="/assets/cbe.jpg" alt="Portrait photo of Christian Beth" style="zoom:40%;" />
 		</td>
 		<td style="border: none; vertical-align: mid;">
-    <span style="font-size: 1.5em;"><strong>Christian Beth, PhD Candidate</strong></span><br>
+    <span style="font-size: 1.5em;"><strong>Christian Beth, PhD</strong></span><br>
     (He/Him)<br>
     <a href="https://www.uni-kiel.de/en/tf/research/institute-computer-science/archaeoinformatics-data-science" target="_blank" rel="noopener noreferrer">Archaeoinformatics - Data Science Group</a><br>
     <a href="https://www.uni-kiel.de/en/tf/faculty/institutes/computer-science" target="_blank" rel="noopener noreferrer">Department of Computer Science</a><br>
@@ -32,9 +32,10 @@ layout: home
 
 
 
+
 # Bio
 
-I am a PhD candidate in Computer Science at Kiel University, Germany, where I work with Prof. Dr. Matthias Renz on knowledge discovery from semi-structured data. My work spans multiple data modalities, e.g., textual, spatial, and networked data, and is united by a focus on semantics-aware processing: the idea that respecting and exploiting the meaningful structure inherent in data leads to richer, more actionable knowledge. My current research interest centers on heterogeneous information networks (HINs) - graphs in which both nodes and edges carry semantic type information - where I am developing scalable algorithms for similarity search and structural pattern mining. Before this, I completed my M.Sc. at Kiel University in 2020, investigating high-pass graph filters to tackle oversmoothing in deep graph neural networks.<br>
+I am a computer scientist (Dr.-Ing.) at Kiel University, Germany, where I work with Prof. Dr. Matthias Renz. I completed my PhD in 2026 with a thesis on extracting knowledge from semi-structured data, extending the knowledge discovery pipeline to better capture its implicit structure and meaning. My work spans multiple data modalities, e.g., textual, spatial, and networked data, and is united by a focus on semantics-aware processing: the idea that respecting and exploiting the meaningful structure inherent in data leads to richer, more actionable knowledge. My current research interest centers on heterogeneous information networks (HINs) - graphs in which both nodes and edges carry semantic type information - where I am developing scalable algorithms for similarity search and structural pattern mining. Before my doctorate, I completed my M.Sc. at Kiel University in 2020, investigating high-pass graph filters to tackle oversmoothing in deep graph neural networks.<br>
 
 **Languages:** German · Norwegian · English
 
@@ -50,7 +51,6 @@ For a full list of publications, check out my <a href="https://dblp.org/pid/299/
 - ***k*-Local Graphs**. Christian Beth, Pamela Fleischmann, Annika Huch, Daniyal Kazempour, Peer Kröger, Andrea Kulow, Matthias Renz, *DCFS 2025* <a href="https://doi.org/10.1007/978-3-031-97100-6_3" class="doi-link" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://github.com/c-beth/k-local_graphs" class="doi-link" target="_blank" rel="noopener noreferrer">Code</a> <a href="talks/k-local_graphs_slides.pdf" class="download-link" download>Slides</a><br>*(extended journal version invited to special issue of JALC 2026, under review)*
 - **SUSTeR: Sparse Unstructured Spatio Temporal Reconstruction on Traffic Prediction**. Yannick Wölker, Christian Beth, Matthias Renz, Arne Biastoch, *SIGSPATIAL 2023* <a href="https://doi.org/10.1145/3589132.3625631" class="doi-link" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://github.com/ywoelker/SUSTeR" class="doi-link" target="_blank" rel="noopener noreferrer">Code</a>
 - **Integrating Automated Annotation of Magnetic Prospection Data into GIS Workflows in Archaeology** (Demo Paper, 🥈 Best Demo Runner-Up). Steffen Strohm, Finn Witzany, Christian Beth, Matthias Renz, *SIGSPATIAL 2023* <a href="https://doi.org/10.1145/3589132.3625568" class="doi-link" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://doi.org/10.5281/zenodo.10127464" class="doi-link" target="_blank" rel="noopener noreferrer">Poster</a>
-- **Geo-Quantities: A Framework for Automatic Extraction of Measurements and Spatial Context from Scientific Documents** (Demo Paper). Thorge Petersen, Muhammad Asif Suryani, Christian Beth, Hardik Patel, Klaus Wallmann, and Matthias Renz, *SSTD 2021* <a href="https://doi.org/10.1145/3469830.3470911" class="doi-link" target="_blank" rel="noopener noreferrer">Paper</a>
 
 
 # Awards
