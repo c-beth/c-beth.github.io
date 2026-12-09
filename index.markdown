@@ -5,18 +5,14 @@
 layout: home
 ---
 
-<table style="border: none; border-collapse: collapse;" markdown="1">
-	<tr>
-		<td style="border: none; padding-right: 0px; vertical-align: top;">
-			<img src="/assets/cbe.jpg" alt="Portrait photo of Christian Beth" style="zoom:40%;" />
-		</td>
-		<td style="border: none; vertical-align: mid;">
+<div class="profile-header">
+  <img class="profile-photo" src="/assets/cbe.jpg" alt="Portrait photo of Christian Beth">
+  <div class="profile-info">
     <span style="font-size: 1.5em;"><strong>Christian Beth, PhD</strong></span><br>
     (He/Him)<br>
     <a href="https://www.uni-kiel.de/en/tf/research/institute-computer-science/archaeoinformatics-data-science" target="_blank" rel="noopener noreferrer">Archaeoinformatics - Data Science Group</a><br>
     <a href="https://www.uni-kiel.de/en/tf/faculty/institutes/computer-science" target="_blank" rel="noopener noreferrer">Department of Computer Science</a><br>
-    Kiel University, Germany<br>
-    <br>
+    Kiel University, Germany<br><br>
     <div class="profile-links">
     <a href="mailto:{{ site.email }}">{%- include icon-email.svg -%}</a>
     <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener noreferrer">{%- include icon-linkedin.svg -%}</a>
@@ -26,9 +22,8 @@ layout: home
 <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer">{%- include icon-github.svg -%}</a>
 <a href="{{ site.researchgate }}" target="_blank" rel="noopener noreferrer">{%- include icon-researchgate.svg -%}</a>
 </div>
-</td>
-	</tr>
-</table>
+  </div>
+</div>
 
 
 
