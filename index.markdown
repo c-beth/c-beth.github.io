@@ -130,7 +130,8 @@ I have co-supervised 25+ theses at the Bachelor's and Master's level across topi
 I have completed nearly 100 hours of university didactics training and taught the following courses at Kiel University:
 
 - Tutorial: Data Science (2021 - 2025), including co-development of lecture slides and course curriculum
-- Master's Seminar: Data Science (2020, 2021, 2025)
+- Bachelor's Seminar: Data Science (2025, 2026)
+- Master's Seminar: Data Science (2020, 2021, 2025, 2026)
 - Master's Project: Data Science and Data Mining (2020, 2021, 2023, 2026)
 - Tutorial: Knowledge Discovery and Data Mining (2019, 2020)
 - Tutorial: Efficient Similarity Search in Large Databases (2020, 2021, 2023, 2024)
